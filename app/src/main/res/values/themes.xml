@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base de la app -->
+    <style name="Theme.ArteAmazApp" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Tema del Splash Screen (hereda del componente oficial) -->
+    <style name="Theme.ArteAmazApp.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0D1F17</item>
+        <item name="postSplashScreenTheme">@style/Theme.ArteAmazApp</item>
+    </style>
+
+</resources>

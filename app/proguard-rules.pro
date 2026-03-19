@@ -1,0 +1,2 @@
+-keep class com.arcentales.arteamazapp.domain.model.** { *; }
+-keep class com.google.firebase.** { *; }

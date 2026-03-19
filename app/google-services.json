@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434340538643",
+    "project_id": "arteamazapp",
+    "storage_bucket": "arteamazapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434340538643:android:2178adc6290e5c0a8692e6",
+        "android_client_info": {
+          "package_name": "com.arcentales.arteamazapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpj0Qyqt3Q0P2J-6lnB5fKLZMQy29OXgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
